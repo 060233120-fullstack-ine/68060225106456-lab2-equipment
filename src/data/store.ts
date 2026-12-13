@@ -31,3 +31,5 @@ export function loadItems(): Equipment[] {
 export function saveItems(items: readonly Equipment[]): void {
   saved = [...items];
 }
+
+
